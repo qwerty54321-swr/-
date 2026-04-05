@@ -1,0 +1,23 @@
+version: "3.9"
+services:
+  bot:
+    build: .
+    env_file:
+      - .env
+    depends_on:
+      - redis
+      - postgres
+    volumes:
+      - ./logs:/app/logs
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: secbot
+      POSTGRES_USER: secbot
+      POSTGRES_PASSWORD: secbot
+    ports:
+      - "5432:5432"
