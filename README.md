@@ -23,11 +23,16 @@ make run
 - `ADMIN_USERNAME` — username for `/stats`
 - `DB_PATH` — sqlite file path
 - `RATE_LIMIT_RPS` — default 10
+- `HIBP_API_KEY` — API key from haveibeenpwned.com
 
 ## Docker
 ```bash
 docker compose up --build
 ```
+
+## HIBP integration
+- Команда: `/hibp email@example.com`
+- Проверяет утечки аккаунта через API haveibeenpwned.com \(v3\)
 
 ## Run tests
 ```bash

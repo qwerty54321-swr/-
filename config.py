@@ -10,6 +10,7 @@ class Settings:
     log_dir: str = os.getenv("LOG_DIR", "logs")
     db_path: str = os.getenv("DB_PATH", "bot.db")
     requests_per_second: int = int(os.getenv("RATE_LIMIT_RPS", "10"))
+    hibp_api_key: str = os.getenv("HIBP_API_KEY", "")
 
 
 settings = Settings()

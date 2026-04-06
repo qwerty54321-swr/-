@@ -12,7 +12,7 @@ SERVICES = {
     "osint": Service(
         "osint",
         "🔎 OSINT Intelligence",
-        "Модули: name/email/mobile/IP/domain, утечки, WHOIS/DNS/ASN, риск-скоринг, рекомендации hardening.",
+        "Модули: name/email/mobile/IP/domain, утечки, WHOIS/DNS/ASN, риск-скоринг, рекомендации hardening. Проверка утечек: команда /hibp email@example.com.",
     ),
     "pentest": Service(
         "pentest",

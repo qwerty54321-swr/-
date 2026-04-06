@@ -7,6 +7,7 @@ from database import Database, Session
 from handlers.admin import demo_report_handler, stats_handler
 from handlers.callbacks import callback_handler
 from handlers.errors import error_handler
+from handlers.hibp import hibp_handler
 from handlers.messages import text_handler
 from handlers.start import start_handler
 from logger import setup_logger
@@ -33,6 +34,7 @@ async def run() -> None:
     app.add_handler(CommandHandler("start", start_handler))
     app.add_handler(CommandHandler("demo_report", demo_report_handler))
     app.add_handler(CommandHandler("stats", stats_handler))
+    app.add_handler(CommandHandler("hibp", hibp_handler))
     app.add_handler(CallbackQueryHandler(callback_handler))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, text_handler))
     app.add_error_handler(error_handler)
